@@ -1,100 +1,59 @@
-# 👋 Hi, I'm Leandro Fusco
+# Leandro Fusco
+### Senior Data Scientist | Machine Learning Engineering • MLOps • Applied GenAI
 
-### Senior Data Scientist | Machine Learning • MLOps • GenAI
+I build data products and machine learning systems that turn complex business problems into measurable decisions. My work spans customer analytics, churn prediction, fraud detection, risk modeling, and production-oriented ML.
 
-Senior Data Scientist with 6+ years of experience designing, building, and deploying machine learning systems for real-world business problems, with experience across finance, customer analytics, fraud, and risk-related use cases.
-
-I focus on transforming data into reliable decision-making systems, with strong emphasis on explainability, performance, scalability, and measurable business impact.
-
----
-
-## 🔹 Core Expertise
-
-- **Machine Learning:** LightGBM, XGBoost, statistical modeling, model validation, explainability, and threshold optimization
-- **Risk & Fraud:** credit decisioning, fraud detection, imbalanced classification, and risk modeling
-- **Feature Engineering:** Polars, Pandas, SQL, and high-performance data pipelines
-- **MLOps:** MLflow, Docker, FastAPI, model monitoring, and drift detection
-- **GenAI:** RAG pipelines, LLM applications, embeddings, and structured extraction
-- **Data & Cloud:** BigQuery, Spark, Databricks, AWS, GCP, Vertex AI, and Amazon Bedrock
+[LinkedIn](https://www.linkedin.com/in/leandro-fusco/) · [GitHub](https://github.com/leandrofusco)
 
 ---
 
-## 🔹 What I Focus On
+## What I work on
 
-- Designing **production-ready ML systems**
-- Building **explainable and governable models**
-- Translating predictions into **business decisions**
-- Designing **scalable and cost-aware architectures**
-- Connecting **data, models, and measurable business impact**
+- **Predictive modeling:** churn, fraud detection, classification, anomaly detection, and risk scoring.
+- **Modeling & explainability:** LightGBM, XGBoost, Scikit-learn, model validation, threshold selection, and feature importance.
+- **Data engineering for ML:** Python, SQL, Polars, Pandas, Spark, and BigQuery.
+- **MLOps:** MLflow, Docker, FastAPI, CI/CD, model serving, monitoring, and drift detection.
+- **Applied GenAI:** LLM applications, RAG, embeddings, structured extraction, and evaluation.
+- **Cloud & platforms:** AWS, Amazon Bedrock, GCP, Databricks, and Vertex AI.
 
----
+## Selected work
 
-## 📌 Selected Projects
+### Production-oriented machine learning
+[**ML Production Pipeline**](https://github.com/leandrofusco/ml-production-pipeline)
 
-Projects that represent how I approach machine learning from problem definition to production-oriented solutions:
+An end-to-end project exploring the lifecycle of a churn prediction system: feature engineering, time-aware validation, model training, inference, experiment tracking, and monitoring concepts.
 
-- 🔹 **[ml-production-pipeline](https://github.com/leandrofusco/ml-production-pipeline)** — End-to-end ML system covering feature engineering, training, deployment, and monitoring
+### Fraud detection
+[**Credit Card Fraud Detection**](https://github.com/leandrofusco/Credit-Card-Fraud-Detection)
 
-- 🔹 **[genai-rag-enterprise](https://github.com/leandrofusco/genai-rag-enterprise)** — Retrieval-Augmented Generation applied to business data, with focus on evaluation, reliability, and cost awareness
+Exploratory analysis and machine learning for imbalanced transaction data, with attention to fraud patterns and evaluation.
 
-- 🔹 **[ml-system-design](https://github.com/leandrofusco/ml-system-design)** — Machine learning architecture decisions, trade-offs, scalability, and production considerations
+[**Predictive Fraud Detection**](https://github.com/leandrofusco/ML_Preditivo_para-Deteccao_de-Fraudes)
 
----
+A notebook-based project covering data preparation and exploratory analysis for fraud detection.
 
-## 🧠 Machine Learning Approach
+## Professional focus
 
-I believe strong Data Science is not only about model performance.
+In my current role as a Senior Data Scientist, I work on predictive models for customer churn and suspicious transaction detection, translating model outputs into actionable insights for business teams.
 
-A production ML solution should connect:
+Previously, I worked across customer analytics, operational prediction, automation, and data products in technology and services environments.
 
-**Business Problem → Data → Features → Model → Evaluation → Explainability → Deployment → Monitoring → Business Impact**
+## How I approach ML
 
-I particularly enjoy working on problems where machine learning supports decisions involving **risk, fraud, customer behavior, and operational efficiency**.
+**Business framing → Data quality → Feature engineering → Validation → Modeling → Explainability → Deployment → Monitoring → Business impact**
 
----
+I value reliable evaluation, leakage prevention, reproducibility, clear trade-offs, and models that can be operated responsibly—not just strong offline metrics.
 
-## 🛠️ Technology Stack
+## Technical toolkit
 
-### Programming & Data
-
-`Python` · `SQL` · `Polars` · `Pandas` · `Spark` · `BigQuery`
-
-### Machine Learning
-
-`Scikit-learn` · `LightGBM` · `XGBoost` · `PyTorch` · `SHAP`
-
-### MLOps & Production
-
-`MLflow` · `Docker` · `FastAPI` · `CI/CD` · `Model Monitoring` · `Drift Detection`
-
-### Generative AI
-
-`LLMs` · `RAG` · `Embeddings` · `Llama` · `Hugging Face` · `Claude`
-
-### Cloud & Platforms
-
-`AWS` · `GCP` · `Databricks` · `Vertex AI` · `Amazon Bedrock` · `OCI`
+| Area | Tools |
+|---|---|
+| Programming & data | Python, SQL, Polars, Pandas, Spark, BigQuery |
+| Machine learning | Scikit-learn, LightGBM, XGBoost |
+| MLOps & APIs | MLflow, Docker, FastAPI, CI/CD |
+| Generative AI | LLMs, RAG, embeddings, Amazon Bedrock |
+| Cloud & platforms | AWS, GCP, Databricks, Vertex AI |
 
 ---
 
-## 📈 Areas of Interest
-
-- Machine Learning in production
-- Credit Risk & Decisioning
-- Fraud Detection
-- Customer Analytics & Churn
-- Model Explainability
-- MLOps & ML System Design
-- Generative AI & LLM Applications
-- Scalable Data & ML Architectures
-
----
-
-## 📫 Connect with me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/leandro-fusco/)
-- 💻 [GitHub](https://github.com/leandrofusco)
-
----
-
-⭐ Feel free to explore my repositories and projects.
+⭐ Feel free to explore the repositories and connect on [LinkedIn](https://www.linkedin.com/in/leandro-fusco/).
