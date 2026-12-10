@@ -3,7 +3,7 @@
 
 I build data products and machine learning systems that turn complex business problems into measurable decisions. My work spans customer analytics, churn prediction, fraud detection, risk modeling, and production-oriented ML.
 
-[LinkedIn](https://www.linkedin.com/in/leandro-fusco/) · [GitHub](https://github.com/leandrofusco)
+[LinkedIn](https://www.linkedin.com/in/leandro-fusco/) · [Portfolio](https://leandrofusco.github.io/) · [GitHub](https://github.com/leandrofusco)
 
 ---
 
@@ -34,7 +34,7 @@ A notebook-based project covering data preparation and exploratory analysis for 
 
 ## Professional focus
 
-In my current role as a Senior Data Scientist, I work on predictive models for customer churn and suspicious transaction detection, translating model outputs into actionable insights for business teams.
+At Superlógica, where I work as a Senior Data Scientist, I develop predictive models for customer churn and suspicious transaction detection, translating model outputs into actionable insights for business teams.
 
 Previously, I worked across customer analytics, operational prediction, automation, and data products in technology and services environments.
 
